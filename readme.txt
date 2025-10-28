@@ -1,0 +1,1 @@
+se esta trabajando en hacer un programa robusto con tkinter de forma tal que lo exportado en el Excel sea un formato ajustado, en particular los .XLS
